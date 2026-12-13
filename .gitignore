@@ -5,3 +5,9 @@ __pycache__/
 *.mp4
 *.cache
 *.pdf
+android/.gradle/
+android/.idea/
+android/.kotlin/
+android/local.properties
+android/**/build/
+yolo11n.pt
